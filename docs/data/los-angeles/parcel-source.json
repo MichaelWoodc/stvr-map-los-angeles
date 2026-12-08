@@ -1,0 +1,13 @@
+{
+  "source": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+  "bounds": [
+    -118.66817600012067,
+    33.70365200005196,
+    -118.15528899989148,
+    34.33730599999661
+  ],
+  "selection": "envelope intersects; includes land outside boundary",
+  "count": 1413976,
+  "object_id_field": "OBJECTID",
+  "scottsdale_note": null
+}
