@@ -1,0 +1,40 @@
+{
+  "audit_utc": "2026-10-05T22:42:31.658690+00:00",
+  "area_id": "06_los_angeles",
+  "name": "Los Angeles \u2014 Los Angeles County, California",
+  "kind": "municipality",
+  "map_unique_listings": 12993,
+  "map_markers_inside_boundary": 4902,
+  "map_markers_outside_boundary": 8036,
+  "map_listings_missing_marker": 55,
+  "marker_coverage_percent": 99.58,
+  "observation_first_utc": "2026-09-30T02:45:58.430969+00:00",
+  "observation_last_utc": "2026-10-02T04:01:25.572405+00:00",
+  "place_folder": "California/Los_Angeles",
+  "map_state": "finished",
+  "map_issues": {
+    "error": 17
+  },
+  "license_rows": 4355,
+  "registry_comparison_count": 4355,
+  "selected_rows": 4355,
+  "deduplication_field": "HSR Number",
+  "source_status_field": "Status",
+  "source_status_values": [
+    "Active"
+  ],
+  "count_basis": "Public Active home-sharing registrations; older snapshot. Hotels and longer stays are outside this register. Identifiers are masked; distinct full public rows counted instead of merging repeated masked IDs.",
+  "license_csv": "place_data/California/Los_Angeles/licenses.csv",
+  "source_status_counts": {
+    "Active": 4355
+  },
+  "availability": "public_file_available",
+  "raw_count_gap": 8638,
+  "inside_marker_count_gap": 547,
+  "gap_percent_of_inside_markers": 11.16,
+  "rank_eligible": true,
+  "download_count_verified": null,
+  "license_source": null,
+  "license_retrieved_utc": "Earlier saved source snapshot; consult source provenance",
+  "license_provenance": "place_data/California/Los_Angeles/PROVENANCE.json"
+}
